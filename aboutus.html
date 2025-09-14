@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spots For Sprouts About Us</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons (optional but nice to have) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+
+    <!-- personal css style sheet -->
+    <link rel="stylesheet" href="css/aboutusstyle.css">
+
+    <style>
+        .search-container {
+            position: relative;
+        }
+        
+        .search-results {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background: #212529;
+            border: 1px solid black;
+            border-top: none;
+            border-radius: 0 0 0.375rem 0.375rem;
+            max-height: 300px;
+            overflow-y: auto;
+            z-index: 1000;
+            display: none;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .search-results.show {
+            display: block;
+        }
+        
+        .search-result-item {
+            padding: 10px 15px;
+            cursor: pointer;
+            border-bottom: 1px solid black;
+            transition: background-color 0.2s;
+        }
+        
+        .search-result-item:last-child {
+            border-bottom: none;
+        }
+        
+        .search-result-item:hover,
+        .search-result-item.active {
+            background-color: #1a1d20;
+        }
+        
+        .search-result-item .title {
+            font-weight: 500;
+            margin-bottom: 2px;
+        }
+        
+        .search-result-item .description {
+            font-size: 0.875rem;
+            color: white;
+            margin: 0;
+        }
+        
+        .highlight {
+            background-color: ;
+            font-weight: 500;
+        }
+        
+        .no-results {
+            padding: 15px;
+            text-align: center;
+            color: white;
+        }
+    </style>
+<!-- All images on this page are AI generated -->
+</head>
+<body data-bs-theme="dark">
+    <div class="container-fluid bg-dark-subtle py-2 mb-2">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <a class="navbar-brand fs-3 fw-bolder text-primary" href="#">
+                    Spots
+                </a>
+                <a class="navbar-brand fs-3 fw-bolder text-primary-emphasis" href="#">
+                    For
+                </a>
+                <a class="navbar-brand fs-3 fw-bolder text-primary text-opacity-50" href="#">
+                    Sprouts
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">
+                                Home
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="aboutus.html">
+                                About Us
+                            </a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Services
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="housing.html">
+                                    Housing
+                                </a></li>
+                                <li><a class="dropdown-item" href="socialworkers.html">
+                                    Social Workers
+                                </a></li>
+                                <li><a class="dropdown-item" href="relocation.html">
+                                    Relocation Assistance
+                                </a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <form class="d-flex search-container" role="search" id="searchForm">
+                        <input class="form-control me-2" type="search" placeholder="..." id="searchInput" aria-label="Search"/>
+                        <button class="btn btn-outline-primary" type="submit">
+                            Search
+                        </button>
+                        <div class="search-results" id="searchResults">
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </div>
+    <div>
+        <div class="container d-flex justify-content-center p-2 fs-1 fw-bolder">
+            About Our Organization
+        </div>
+        <div class="container d-flex justify-content-center mt-2" style="max-width: 1020px; max-height: 400px;">
+            <img src="pics/teens_and_tree.jpg" class="img-fluid border border-5 border-primary rounded" alt="our residents chatting together at our Smith Group Home">
+        </div>
+        <div class="container d-flex justify-content-center fs-5 fw-bold text-dark bg-primary border rounded text-center mt-4 mb-5 pt-1 pb-2" style="max-width: 1000px; max-height: 600px;">
+            At Spots For Sprouts, we work to make sure all the kids and teens in the Augusta area has a place to live. Whether they are leaving an abusive and harmful home environment or have no place to live, we will work to house them in one of our regional group homes or find a spot for them if our beds are filled. Regardless of the situation, we will never turn away a child in need.
+        </div>
+    </div>
+    <div class="container-fluid bg-primary pb-5">
+        <div class="d-flex justify-content-center p-2 m-0 fs-1 text-dark fw-bolder text-center">
+            How We Got Started
+        </div>
+        <div class="container d-flex justify-content-center mt-2" style="max-width: 300px; max-height: 400px;">
+            <img src="pics/our_founder.png" class="img-fluid imaginate rounded" alt="potrait photo of our founder, Sid Flanderman">
+        </div>
+        <div class="container d-flex justify-content-center fs-5 fw-bold text-white bg-primary-subtle border border-0 rounded text-center mt-4 pt-1 pb-2" style="max-width: 1000px; max-height: 600px;">
+            Our founder, Sid Flanderman, established our organization in 1989. He became inspired after seeing how many children were being neglected due to their harmful home lives and the lack of resources in the community. He started out with one group home and one soup kitchen, which was unable to serve everyone's needs. After four decades of hard work, he has built an orgqanization that has been able to tackle the issues in our community and serve our people. Our organization now has three group homes, a social worker services center,  and a relocation services center.
+        </div>
+    </div>
+    <div>
+        <div class="container d-flex justify-content-center p-2 fs-1 fw-bolder">
+            Our Future Plans
+        </div>
+        <div class="container d-flex justify-content-center mt-2" style="max-width: 1020px; max-height: 400px;">
+            <img src="pics/building_under_construction.png" class="img-fluid border border-5 border-primary rounded" alt="Our new building amid construction">
+        </div>
+        <div class="container d-flex justify-content-center fs-5 fw-bold text-dark bg-primary border border-0 border-primary-subtle rounded text-center mt-4 mb-5 pt-1 pb-2" style="max-width: 1000px; max-height: 600px;">
+            Our future goals are currently very simple, we want to maintain all of our current projects and services. We are constructing one new social worker services center, which will begin construction in spring 2026. We have seen our current organizational size work well in our goal of serving the Augusta area. Maintaining and expanding our organization will stay our main priority for the foreseeable future. We have confidence in our current organizational model, and assure all that our organization will continue to do just as well, if not, better in upholding our services and standards.
+        </div>
+    </div>
+    <footer>
+        <div class="container-fluid bg-primary-subtle pt-3 pb-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col">
+                        <img src="logo/spots_for_sprouts_logo.png" class="img-fluid border border-5 border-primary-subtle rounded mt-4" style="max-width: 300px; max-height: 300px;" alt="The Spots For Sprouts Logo">
+                    </div>
+                    <div class="col">
+                        <div class="text-center fs-3 fw-bold p-1">
+                            Want To Know More?
+                        </div>
+                        <hr>
+                        <div class="fs-5 p-1">
+                            <a href="...">
+                                Terms and Services
+                            </a>
+                        </div>
+                        <div class="fs-5 p-1">
+                            <a href="...">
+                                Our FAQ's
+                            </a>
+                        </div>
+                        <div class="fs-5 p-1">
+                            If you wish to join Spots For Sprouts, or are seeking our services, refer to the 'Contact Us' section.
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="text-center fs-3 fw-bold p-1">
+                            Contact Us
+                        </div>
+                        <hr>
+                        <div class="fs-5 p-1">
+                            Email: <!--spots.for.sprouts@gmail.com-->
+                        </div>
+                        <div class="fs-5 p-1">
+                            Phone Number: <!--1-207-033-6903-->
+                        </div>
+                        <div class="fs-5 p-1">
+                            Address: <!--369 random ave, Augusta, ME, 04336-->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+<!-- Bootstrap JavaScript Bundle (includes Popper) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Ai generated code for search function -->
+<script>
+        //this code has been generated by Claude AI
+
+        // Define your pages/content here
+    const pages = [
+        {
+            title: "Home",
+            description: "Spots for Sprouts homepage",
+            url: "index.html",
+            keywords: ["index", "start", "home", "spots", "sprouts"],
+        },
+        {
+            title: "About Us",
+            description: "Learn More About Our Organization",
+            url: "aboutus.html",
+            keywords: ["about", "us", "history", "founder", "purpose"]
+        },
+        {
+            title: "Housing",
+            description: "Our In-House Group Home and Housing Program",
+            url: "housing.html",
+            keywords: ["housing", "residential", "group", "home", "house", "rehab"]
+        },
+        {
+            title: "Social Workers",
+            description: "Our On-Staff Social Workers Services",
+            url: "socialworker.html",
+            keywords: ["social", "worker", "personnel", "case", "meeting"]
+        },
+        {
+            title: "Relocation",
+            description: "Our Relocation Services",
+            url: "relocation.html",
+            keywords: ["relocation", "move", "moving", "change", "house", "locate"]
+        },
+    ];
+
+    const searchInput = document.getElementById('searchInput');
+    const searchResults = document.getElementById('searchResults');
+    const searchForm = document.getElementById('searchForm');
+    let currentFocus = -1;
+
+        // Function to highlight matching text
+    function highlightMatch(text, query) {
+        const regex = new RegExp(`(${query})`, 'gi');
+        return text.replace(regex, '<span class="highlight">$1</span>');
+    }
+
+        // Function to search pages
+
+    function searchPages(query) {
+        if (!query) return [];
+
+        query = query.toLowerCase();
+        return pages.filter(page => {
+            const inTitle = page.title.toLowerCase().includes(query);
+            const inDescription = page.description.toLowerCase().includes(query);
+            const inKeywords = page.keywords.some(keyword => 
+                keyword.toLowerCase().includes(query)
+                );
+            return inTitle || inDescription || inKeywords;
+        });
+    }
+
+        // Function to display search results
+    function displayResults(results, query) {
+        if (results.length === 0) {
+            searchResults.innerHTML = '<div class="no-results">No results found</div>';
+            searchResults.classList.add('show');
+            return;
+        }
+
+        const html = results.map((result, index) => `
+                <div class="search-result-item" data-url="${result.url}" data-index="${index}">
+                    <div class="title">${highlightMatch(result.title, query)}</div>
+                    <div class="description">${highlightMatch(result.description, query)}</div>
+                </div>
+        `).join('');
+
+        searchResults.innerHTML = html;
+        searchResults.classList.add('show');
+        currentFocus = -1;
+    }
+
+        // Function to hide search results
+    function hideResults() {
+        searchResults.classList.remove('show');
+        currentFocus = -1;
+    }
+
+        // Function to handle keyboard navigation
+    function navigateResults(direction) {
+        const items = searchResults.querySelectorAll('.search-result-item');
+        if (items.length === 0) return;
+
+            // Remove active class from current item
+        if (currentFocus >= 0 && currentFocus < items.length) {
+            items[currentFocus].classList.remove('active');
+        }
+
+            // Update focus
+        if (direction === 'down') {
+            currentFocus = (currentFocus + 1) % items.length;
+        } else if (direction === 'up') {
+            currentFocus = currentFocus <= 0 ? items.length - 1 : currentFocus - 1;
+        }
+
+            // Add active class to new item
+        items[currentFocus].classList.add('active');
+        items[currentFocus].scrollIntoView({ block: 'nearest' });
+    }
+
+        // Function to select current result
+    function selectCurrentResult() {
+        const items = searchResults.querySelectorAll('.search-result-item');
+        if (currentFocus >= 0 && currentFocus < items.length) {
+            const url = items[currentFocus].dataset.url;
+            navigateToPage(url);
+        }
+    }
+
+        // Function to navigate to page
+    function navigateToPage(url) {
+            // In a real application, you would navigate to the actual URL
+            // For this demo, we'll just show an alert
+            //alert(`Navigating to: ${url}`);
+
+            // In production, you would use:
+        window.location.href = url;
+
+        hideResults();
+        searchInput.value = '';
+    }
+
+        // Event listener for input
+    searchInput.addEventListener('input', (e) => {
+        const query = e.target.value.trim();
+
+        if (query.length === 0) {
+            hideResults();
+            return;
+        }
+
+        const results = searchPages(query);
+        displayResults(results, query);
+    });
+
+        // Event listener for keyboard navigation
+    searchInput.addEventListener('keydown', (e) => {
+        if (!searchResults.classList.contains('show')) return;
+
+        switch(e.key) {
+        case 'ArrowDown':
+            e.preventDefault();
+            navigateResults('down');
+            break;
+        case 'ArrowUp':
+            e.preventDefault();
+            navigateResults('up');
+            break;
+        case 'Enter':
+            e.preventDefault();
+            if (currentFocus >= 0) {
+                selectCurrentResult();
+            }
+            break;
+        case 'Escape':
+            hideResults();
+            break;
+        }
+    });
+
+        // Event listener for clicking results
+    searchResults.addEventListener('click', (e) => {
+        const resultItem = e.target.closest('.search-result-item');
+        if (resultItem) {
+            const url = resultItem.dataset.url;
+            navigateToPage(url);
+        }
+    });
+
+        // Event listener for form submission
+    searchForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+            // You can implement full search page navigation here if needed
+    });
+
+        // Hide results when clicking outside
+    document.addEventListener('click', (e) => {
+        if (!searchForm.contains(e.target)) {
+            hideResults();
+        }
+    });
+
+        // Show results when focusing back on input with existing query
+    searchInput.addEventListener('focus', (e) => {
+        const query = e.target.value.trim();
+        if (query.length > 0) {
+            const results = searchPages(query);
+            displayResults(results, query);
+        }
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+%body {
+    margin: 0;
+    padding: 1rem;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+    max-width: 90%;
+}
+
+/* Background image layer */
+.bg-image {
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+    background-image: url('pics/augusta_maine_skyline.avif');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0.8;
+    border-radius: 0px;
+    z-index: 1;
+}
+
+/* White overlay */
+.overlay {
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 0px;
+    z-index: 2;
+}
+
+/* Main container */
+.container100 {
+    position: relative;
+    min-height: 0vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 3;
+}
+
+.content {
+    padding: 40px;
+    text-align: center;
+}
+
+/*.card {
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.2);
+    display:flex;
+    align-items: space-evenly;
+}*/
+
+h1 {
+    color: #333;
+    font-weight: 300;
+}
+
+.lead {
+    color: #555;
+}
+
+/* text stuff  css below */
+
+.centeredout {
+    text-align: center;
+}
+
+.headingout {
+    color: white;
+}
+
